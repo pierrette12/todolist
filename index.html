@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todolist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="todo-container">
+        <h2> Ma todo list</h2>
+        <div class="input-contenair">
+        <input type="text" id="taskInput" placeholder="ajouter une nouvelle tache">
+    <button id="addbtn"> Ajouter</button></div>
+    </div>
+    <!--tri visuellement l'affichage de la liste sans effacer-->
+    <div class="filters">
+            <button class="filter-btn active" data-filter="all">Toutes</button>
+            <button class="filter-btn" data-filter="active">Actives</button>
+            <button class="filter-btn" data-filter="completed">Terminer</button>
+        </div>
+        <ul id="tasklist"></ul>
+        <div class="todo-footer">
+            <span id="taskCounter">0 tâche restante</span>
+            <button id="clearCompletedBtn">Effacer les terminer</button>
+        </div>
+    </div> 
+    <div class="todo-footer">
+    <span id="taskCounter">
+    <button id="clearCompletedBtn">
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
